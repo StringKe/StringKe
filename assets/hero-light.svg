@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" fill="none">
+  <defs>
+    <clipPath id="card"><rect width="880" height="300" rx="20"/></clipPath>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#09090b"/>
+      <stop offset="1" stop-color="#52525b"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#09090b" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="fade" cx="0.75" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask"><rect width="880" height="300" fill="url(#fade)"/></mask>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; white-space: pre; }
+    .a { animation: drift 18s ease-in-out infinite alternate; }
+    .b { animation: drift 22s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(-120px, 40px); } }
+    .in { opacity: 0; animation: in 0.9s cubic-bezier(.2,.7,.2,1) forwards; }
+    .d1 { animation-delay: .1s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .6s; }
+    @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .a, .b { animation: none; } .in { animation: none; opacity: 1; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="880" height="300" fill="#fafafa"/>
+    <g filter="url(#blur)">
+      <ellipse class="a" cx="700" cy="40" rx="220" ry="110" fill="#818cf8" fill-opacity="0.35"/>
+      <ellipse class="b" cx="840" cy="230" rx="180" ry="90" fill="#22d3ee" fill-opacity="0.25"/>
+      <ellipse class="a" cx="520" cy="300" rx="160" ry="70" fill="#e879f9" fill-opacity="0.2"/>
+    </g>
+    <rect width="880" height="300" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect x="0.5" y="0.5" width="879" height="299" rx="19.5" stroke="#09090b" stroke-opacity="0.08"/>
+  </g>
+  <g class="in d1"><text x="56" y="130" class="sans" font-size="72" font-weight="700" letter-spacing="-2" fill="url(#name)">StringKe</text></g>
+  <g class="in d2"><text x="58" y="178" class="sans" font-size="22" fill="#52525b">Full-stack engineer building developer tools and coding agents.</text></g>
+  <g class="in d3"><text x="58" y="246" class="mono" font-size="13" letter-spacing="2" fill="#71717a">9+ YEARS OPEN SOURCE   /   UAE   /   TYPESCRIPT · RUST · GO</text></g>
+</svg>
