@@ -13,7 +13,7 @@ Location:  UAE
 Languages: TypeScript / Rust / Go
 Stack:     Frontend / Backend / DevOps
 stringke@github:~$ cat ~/.plan
-&gt; Developer tools: database design, terminal automation, the web
+&gt; Building developer tools and coding-agent workflows
 &gt; Open source since 2017</desc>
   <style>
     .tt { font-family: JetBrains Mono, Fira Code, Ubuntu Mono, Consolas, Monaco, monospace; font-size: 14px; white-space: pre; }
@@ -177,7 +177,7 @@ stringke@github:~$ cat ~/.plan
     </g>
 
     <g transform="translate(0, 403.2)" class="fade-in" style="animation-delay: 6650ms">
-      <text class="tt"><tspan fill="#7dcfff">&gt;</tspan><tspan fill="#c0caf5"> Developer tools: database design, terminal automation, the web</tspan></text>
+      <text class="tt"><tspan fill="#7dcfff">&gt;</tspan><tspan fill="#c0caf5"> Building developer tools and coding-agent workflows</tspan></text>
     </g>
 
     <g transform="translate(0, 428.4)" class="fade-in" style="animation-delay: 6700ms">

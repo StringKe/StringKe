@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "terminal.yml"
+      - "terminal-mobile.yml"
       - "profile-3d-contrib.json"
       - ".github/workflows/generate-profile.yml"
 
@@ -25,6 +26,12 @@ jobs:
           output: assets/terminal.svg
           strict: true
 
+      - uses: williamzujkowski/svg-terminal@v1.4.0
+        with:
+          config: terminal-mobile.yml
+          output: assets/terminal-mobile.svg
+          strict: true
+
       - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -36,6 +43,6 @@ jobs:
           commit_message: "chore(profile): 更新主页 SVG"
           repo: ${{ github.repository }}
           branch: main
-          file_pattern: "assets/terminal.svg profile-3d-contrib/contrib.svg"
+          file_pattern: "assets/terminal.svg assets/terminal-mobile.svg profile-3d-contrib/contrib.svg"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

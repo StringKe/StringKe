@@ -35,5 +35,5 @@ blocks:
     config:
       command: "cat ~/.plan"
       lines:
-        - "[[fg:cyan]]>[[/fg]] Developer tools: database design, terminal automation, the web"
+        - "[[fg:cyan]]>[[/fg]] Building developer tools and coding-agent workflows"
         - "[[fg:yellow]]>[[/fg]] Open source since 2017"
