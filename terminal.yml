@@ -1,0 +1,39 @@
+theme: tokyo-night
+
+window:
+  width: 880
+  title: "stringke@github: ~"
+  autoHeight: true
+
+terminal:
+  prompt: "stringke@github:~$ "
+
+effects:
+  textGlow: true
+  shadow: true
+  scanlines: true
+
+blocks:
+  - block: motd
+    config:
+      title: "STRINGKE"
+      subtitle: "Build tools that make developers' lives easier."
+
+  - block: custom
+    config:
+      command: "neofetch"
+      lines:
+        - "[[fg:cyan]]stringke[[/fg]]@[[fg:cyan]]github[[/fg]]"
+        - "[[fg:brightBlack]]-------------------[[/fg]]"
+        - "[[fg:blue]]Role[[/fg]]:      Full-stack engineer"
+        - "[[fg:blue]]Uptime[[/fg]]:    9+ years in open source"
+        - "[[fg:blue]]Location[[/fg]]:  UAE"
+        - "[[fg:blue]]Languages[[/fg]]: TypeScript / Rust / Go"
+        - "[[fg:blue]]Stack[[/fg]]:     Frontend / Backend / DevOps"
+
+  - block: custom
+    config:
+      command: "cat ~/.plan"
+      lines:
+        - "[[fg:cyan]]>[[/fg]] Developer tools: database design, terminal automation, the web"
+        - "[[fg:yellow]]>[[/fg]] Open source since 2017"

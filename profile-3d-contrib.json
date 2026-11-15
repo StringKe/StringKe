@@ -1,0 +1,14 @@
+{
+  "type": "rainbow",
+  "fileName": "contrib.svg",
+  "backgroundColor": "#1a1b26",
+  "foregroundColor": "#c0caf5",
+  "strongColor": "#7aa2f7",
+  "weakColor": "#565f89",
+  "radarColor": "#bb9af7",
+  "growingAnimation": true,
+  "saturation": "60%",
+  "contribLightness": ["22%", "35%", "45%", "55%", "65%"],
+  "duration": "12s",
+  "hueRatio": -7
+}
